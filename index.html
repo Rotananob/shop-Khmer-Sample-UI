@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khmer Shop - ហាងអេឡិចត្រូនិចខ្មែរមិន</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="site-header" class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="logo">ខ្មែរ<span class="logo-accent">Shop</span></a>
+            <nav id="main-nav" class="nav">
+                <a href="#home">ទំព័រដើម</a>
+                <a href="#products">ផលិតផល</a>
+                <a href="#about">អំពី​ពួក​យើង</a>
+                <a href="#contact">ទាក់ទង</a>
+            <div class="actions">
+                <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <button id="cart-btn" class="cart-btn" aria-label="Cart">
+                    <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-slider" aria-hidden="false">
+                <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=80')">
+                    <div class="slide-content">
+                        <h1>បរិយាកាសទំនើប សម្រាប់ទិញទំនិញ</h1>
+                        <p>រកឃើញផលិតផលគុណភាពខ្ពស់ពីហាងខ្មែរយើងខ្ញុំ</p>
+                        <a href="#products" class="btn primary">ទិញឥឡូវនេះ</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1526178616300-3f2f6ae4d6b6?auto=format&fit=crop&w=1600&q=80')">
+                    <div class="slide-content">
+                        <h1>សេវាបញ្ជាទិញងាយស្រួល</h1>
+                        <p>ដឹកជញ្ជូនលឿន និងសេវាកម្មអតិថិជនចម្លើយ</p>
+                        <a href="#products" class="btn primary">ស្វែងរកឥឡូវនេះ</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1563298723-dcfebaa392e3?auto=format&fit=crop&w=1600&q=80')">
+                    <div class="slide-content">
+                        <h1>ជ្រើសរើសដោយសុវត្ថិភាព</h1>
+                        <p>ការទូទាត់ដែលបានការពារ និងធានាបាន</p>
+                        <a href="#products" class="btn primary">ចាប់ផ្តើម</a>
+                    </div>
+                </div>
+                <button class="slider-control prev" aria-label="Previous">‹</button>
+                <button class="slider-control next" aria-label="Next">›</button>
+            </div>
+        </section>
+        <section id="products" class="products container">
+            <h2 class="section-title">ផលិតផលពេញនិយម</h2>
+            <div class="product-grid" id="product-grid">
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://source.unsplash.com/600x600/?headphones" alt="ផលិតផល A">
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">កាសស្តាប់តន្ត្រី ម៉ូដសម័យ</h3>
+                        <p class="product-price">KHR 120,000 • $30</p>
+                        <button class="btn add-to-cart">បន្ថែមចូលរទេះ</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://source.unsplash.com/600x600/?watch" alt="ផលិតផល B">
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">នាឡិការដៃរចនាស័ព្ទទាន់សម័យ</h3>
+                        <p class="product-price">KHR 480,000 • $120</p>
+                        <button class="btn add-to-cart">បន្ថែមចូលរទេះ</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://source.unsplash.com/600x600/?camera" alt="ផលិតផល C">
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">កាមេរ៉ាឌីហ្សាញទំនើប</h3>
+                        <p class="product-price">KHR 2,400,000 • $600</p>
+                        <button class="btn add-to-cart">បន្ថែមចូលរទេះ</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://source.unsplash.com/600x600/?phone" alt="ផលិតផល D">
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">ទូរស័ព្ទស្មាតហ្វូន</h3>
+                        <p class="product-price">KHR 1,200,000 • $300</p>
+                        <button class="btn add-to-cart">បន្ថែមចូលរទេះ</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://source.unsplash.com/600x600/?laptop" alt="ផលិតផល E">
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">កុំព្យូទ័រយួរដៃ</h3>
+                        <p class="product-price">KHR 3,600,000 • $900</p>
+                        <button class="btn add-to-cart">បន្ថែមចូលរទេះ</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://source.unsplash.com/600x600/?sneakers" alt="ផលិតផល F">
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">ស្បែកជើងកីឡា</h3>
+                        <p class="product-price">KHR 240,000 • $60</p>
+                        <button class="btn add-to-cart">បន្ថែមចូលរទេះ</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h2 class="section-title">អំពី​ពួក​យើង</h2>
+            <p>ខ្មែរShop គឺជាហាងអេឡិចត្រូនិច និងគ្រឿងសំអាងដែលផ្តល់ផលិតផលគុណភាព និងសេវាកម្មល្អបំផុត សម្រាប់អតិថិជនក្នុងស្រុក និងអន្ដរជាតិ។</p>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2 class="section-title">ទំនាក់ទំនង</h2>
+            <p>អ៊ីមែល: support@khmershop.example • ទូរស័ព្ទ: +855 12 345 678</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4>ទាក់ទង</h4>
+                <p>ភ្នំពេញ, កម្ពុជា</p>
+                <p>support@khmershop.example</p>
+                <p>+855 12 345 678</p>
+            </div>
+            <div class="footer-col">
+                <h4>លីងរហ័ស</h4>
+                <a href="#home">ទំព័រដើម</a>
+                <a href="#products">ផលិតផល</a>
+                <a href="#about">អំពី​ពួក​យើង</a>
+            </div>
+            <div class="footer-col">
+                <h4>សង្គម</h4>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📸</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">© <span id="year"></span> Khmer Shop. គ្រប់សិទ្ធិបានរក្សា។</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
